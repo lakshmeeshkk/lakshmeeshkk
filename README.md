@@ -50,7 +50,7 @@ I'm an engineering graduate passionate about transforming raw data into meaningf
 
 ### 📈 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lakshmeeshkk&show_icons=true)
 
 ### 📫 Connect With Me
 
