@@ -1,6 +1,6 @@
 # Hi, I'm Lakshmeesh 👋
 
-## Aspiring Data Analyst | SQL | Python | Power BI | Excel
+##  Data Analyst | SQL | Python | Power BI | Excel
 
 I'm an engineering graduate passionate about transforming raw data into meaningful insights. Currently building my skills in data analysis, visualization, and business intelligence while working on real-world projects.
 
